@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-04T14:01:29 IST" name="Default suite" finished-at="2026-02-04T14:03:30 IST" duration-ms="121637">
+    <groups>
+    </groups>
+    <test started-at="2026-02-04T14:01:29 IST" name="Default test" finished-at="2026-02-04T14:03:30 IST" duration-ms="121637">
+      <class name="testpackage.WikipediaTestClass">
+        <test-method is-config="true" signature="reportsetUp()[pri:0, instance:testpackage.WikipediaTestClass@3cd3e762]" started-at="2026-02-04T14:01:29 IST" name="reportsetUp" finished-at="2026-02-04T14:01:30 IST" duration-ms="1667" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportsetUp -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testpackage.WikipediaTestClass@3cd3e762]" started-at="2026-02-04T14:01:30 IST" name="setUp" finished-at="2026-02-04T14:02:30 IST" duration-ms="59435" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="startTest(java.lang.reflect.Method)[pri:0, instance:testpackage.WikipediaTestClass@3cd3e762]" started-at="2026-02-04T14:02:30 IST" name="startTest" finished-at="2026-02-04T14:02:31 IST" duration-ms="623" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testpackage.WikipediaTestClass.verifyWikipediaSearch() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startTest -->
+        <test-method signature="verifyWikipediaSearch()[pri:0, instance:testpackage.WikipediaTestClass@3cd3e762]" started-at="2026-02-04T14:02:31 IST" name="verifyWikipediaSearch" finished-at="2026-02-04T14:02:49 IST" duration-ms="18150" status="FAIL">
+          <exception class="java.lang.UnsupportedOperationException">
+            <message>
+              <![CDATA[You may not select an option in invisible select]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.UnsupportedOperationException: You may not select an option in invisible select
+at org.openqa.selenium.support.ui.Select.assertSelectIsVisible(Select.java:415)
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:344)
+at org.openqa.selenium.support.ui.Select.selectByVisibleText(Select.java:125)
+at pagepackage.WikipediaPageClass.selectLanguage(WikipediaPageClass.java:38)
+at testpackage.WikipediaTestClass.verifyWikipediaSearch(WikipediaTestClass.java:23)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.UnsupportedOperationException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyWikipediaSearch -->
+        <test-method is-config="true" signature="browserClose(org.testng.ITestResult)[pri:0, instance:testpackage.WikipediaTestClass@3cd3e762]" started-at="2026-02-04T14:02:49 IST" name="browserClose" finished-at="2026-02-04T14:02:49 IST" duration-ms="33" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyWikipediaSearch status=FAILURE method=WikipediaTestClass.verifyWikipediaSearch()[pri:0, instance:testpackage.WikipediaTestClass@3cd3e762] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserClose -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testpackage.WikipediaTestClass@3cd3e762]" started-at="2026-02-04T14:02:49 IST" name="tearDown" finished-at="2026-02-04T14:03:30 IST" duration-ms="41279" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testpackage.WikipediaTestClass -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
